@@ -1,0 +1,71 @@
+study,factor,n_train_levels,model,mean,std
+Buchwald-Hartwig,Additive,2,gbm_desc,15.471245917162209,1.7082108489529593
+Buchwald-Hartwig,Additive,2,gbm_onehot,17.764142300598134,6.97220822205269
+Buchwald-Hartwig,Additive,2,main_effects,16.560643738390535,3.4821101521378623
+Buchwald-Hartwig,Additive,2,mean,24.482306082061655,1.9804157242457492
+Buchwald-Hartwig,Additive,2,ridge_desc,17.407915374185908,3.24042908928101
+Buchwald-Hartwig,Additive,3,gbm_desc,18.29314864410595,4.865681291031945
+Buchwald-Hartwig,Additive,3,gbm_onehot,12.567376073349621,2.177244334628229
+Buchwald-Hartwig,Additive,3,main_effects,14.940419743125426,2.0457567610571084
+Buchwald-Hartwig,Additive,3,mean,23.92707906228097,1.3613214513589464
+Buchwald-Hartwig,Additive,3,ridge_desc,16.109263434948094,2.653689474860214
+Buchwald-Hartwig,Additive,4,gbm_desc,16.24767057611951,5.1211337812274795
+Buchwald-Hartwig,Additive,4,gbm_onehot,11.176913659161485,2.383718683927749
+Buchwald-Hartwig,Additive,4,main_effects,14.222641614156624,1.9583325743512658
+Buchwald-Hartwig,Additive,4,mean,23.731187880007724,1.373284639382952
+Buchwald-Hartwig,Additive,4,ridge_desc,15.525367631251653,2.9471040199442484
+Buchwald-Hartwig,Additive,6,gbm_desc,13.200905674630889,4.094979625118356
+Buchwald-Hartwig,Additive,6,gbm_onehot,11.45236927494757,2.3193244254063536
+Buchwald-Hartwig,Additive,6,main_effects,13.597788180045265,1.6892790436630607
+Buchwald-Hartwig,Additive,6,mean,23.39642472871249,1.065579804086265
+Buchwald-Hartwig,Additive,6,ridge_desc,14.383181749714714,2.3322675121712115
+Buchwald-Hartwig,Additive,8,gbm_desc,12.320265493808042,2.7711862317223397
+Buchwald-Hartwig,Additive,8,gbm_onehot,11.123176997796866,2.294179036633225
+Buchwald-Hartwig,Additive,8,main_effects,13.605258588475374,1.5653935590725279
+Buchwald-Hartwig,Additive,8,mean,23.374036838918894,0.8981480744219215
+Buchwald-Hartwig,Additive,8,ridge_desc,14.198463885154693,2.127083225744588
+Buchwald-Hartwig,Additive,11,gbm_desc,10.772859952691917,2.405191716583581
+Buchwald-Hartwig,Additive,11,gbm_onehot,11.50936949054055,1.9996279933494472
+Buchwald-Hartwig,Additive,11,main_effects,13.672193776160318,1.2346480649812297
+Buchwald-Hartwig,Additive,11,mean,23.488489886494317,1.0466180493835582
+Buchwald-Hartwig,Additive,11,ridge_desc,14.568956362203929,2.0386663872361246
+Buchwald-Hartwig,Additive,14,gbm_desc,11.45263252523336,2.8163898570987977
+Buchwald-Hartwig,Additive,14,gbm_onehot,11.269105681724012,1.5554969650319974
+Buchwald-Hartwig,Additive,14,main_effects,13.61160558562922,0.916733305253286
+Buchwald-Hartwig,Additive,14,mean,23.410697577723962,0.869042814164758
+Buchwald-Hartwig,Additive,14,ridge_desc,14.330166690768174,1.3238581499152564
+Buchwald-Hartwig,Additive,18,gbm_desc,9.33433531285757,1.1574184455909255
+Buchwald-Hartwig,Additive,18,gbm_onehot,10.96602869364896,1.4981473985381244
+Buchwald-Hartwig,Additive,18,main_effects,13.518719524377374,0.8451003632503366
+Buchwald-Hartwig,Additive,18,mean,23.37549226840028,0.7668118439713074
+Buchwald-Hartwig,Additive,18,ridge_desc,13.78324714317169,1.406289948420093
+Buchwald-Hartwig,Aryl halide,2,gbm_desc,28.73272995528116,8.285395913828845
+Buchwald-Hartwig,Aryl halide,2,gbm_onehot,27.190914219345853,6.470424054276771
+Buchwald-Hartwig,Aryl halide,2,main_effects,24.134979027553044,7.874458841652896
+Buchwald-Hartwig,Aryl halide,2,mean,26.19313845695127,6.492843680269664
+Buchwald-Hartwig,Aryl halide,2,ridge_desc,24.53527822335634,7.530149873972056
+Buchwald-Hartwig,Aryl halide,3,gbm_desc,29.867117103776327,8.174855965732744
+Buchwald-Hartwig,Aryl halide,3,gbm_onehot,28.35946883689513,5.575804521005082
+Buchwald-Hartwig,Aryl halide,3,main_effects,23.69525449205412,5.719751417425068
+Buchwald-Hartwig,Aryl halide,3,mean,26.24613334932759,4.28066136005148
+Buchwald-Hartwig,Aryl halide,3,ridge_desc,23.288325320368013,7.131106836303036
+Buchwald-Hartwig,Aryl halide,4,gbm_desc,26.171431221914293,6.486138192597825
+Buchwald-Hartwig,Aryl halide,4,gbm_onehot,24.463195239845618,4.454558011640876
+Buchwald-Hartwig,Aryl halide,4,main_effects,22.61182131877916,4.471844149569505
+Buchwald-Hartwig,Aryl halide,4,mean,25.693419660755595,3.190298618930825
+Buchwald-Hartwig,Aryl halide,4,ridge_desc,22.35734658753708,5.429650935626602
+Buchwald-Hartwig,Aryl halide,6,gbm_desc,23.114172253452683,7.419239781345162
+Buchwald-Hartwig,Aryl halide,6,gbm_onehot,22.536618632151967,3.8426963712867175
+Buchwald-Hartwig,Aryl halide,6,main_effects,21.847921075105802,5.080721906169214
+Buchwald-Hartwig,Aryl halide,6,mean,25.707220241096433,3.37607917611118
+Buchwald-Hartwig,Aryl halide,6,ridge_desc,19.329291451412413,5.336171015100891
+Buchwald-Hartwig,Aryl halide,8,gbm_desc,20.924617409293635,6.780725220025085
+Buchwald-Hartwig,Aryl halide,8,gbm_onehot,23.89434773014698,3.572984607606341
+Buchwald-Hartwig,Aryl halide,8,main_effects,22.42258104013197,6.027030117246584
+Buchwald-Hartwig,Aryl halide,8,mean,26.060388782688445,4.25901162787637
+Buchwald-Hartwig,Aryl halide,8,ridge_desc,19.756619347750362,7.296993846415089
+Buchwald-Hartwig,Aryl halide,11,gbm_desc,16.37951680689589,9.352054371720342
+Buchwald-Hartwig,Aryl halide,11,gbm_onehot,23.54267540788724,6.935279441650148
+Buchwald-Hartwig,Aryl halide,11,main_effects,22.43281857141631,6.6420456607727
+Buchwald-Hartwig,Aryl halide,11,mean,26.197951639530643,4.910853746878538
+Buchwald-Hartwig,Aryl halide,11,ridge_desc,19.121390738412686,7.588984233715608
